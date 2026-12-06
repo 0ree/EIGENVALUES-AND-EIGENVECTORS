@@ -11,7 +11,10 @@ To write a python program to find the Eigenvalues and Eigen Vectors
 ### Step 4: 
 
 ## Program:
+<img width="1328" height="866" alt="image" src="https://github.com/user-attachments/assets/269ca8bd-1517-4cc4-894f-12f2bdf7a675" />
 
 ## Output:
+<img width="1321" height="201" alt="image" src="https://github.com/user-attachments/assets/93d05102-2b65-4061-8521-93b66aea40b0" />
+
 ## Result:
 Thus the Eigenvalue and Eigenvector is successfully solved using python program
